@@ -1,0 +1,39 @@
+{
+  "name": "bogglebuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tactile Fry 1000 spelling lab, calibrated Boggle workbook, and touch-first learning game.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "verify": "node --import tsx scripts/verify-boggle-fry.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "check": "npm run verify && npm run test && npm run typecheck && npm run lint && npm run build"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "3.4.19",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
